@@ -1,0 +1,16 @@
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\bin\Debug\net10.0-windows\Zadanie_2.exe
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\bin\Debug\net10.0-windows\Zadanie_2.deps.json
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\bin\Debug\net10.0-windows\Zadanie_2.runtimeconfig.json
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\bin\Debug\net10.0-windows\Zadanie_2.dll
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\bin\Debug\net10.0-windows\Zadanie_2.pdb
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.Form1.resources
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.csproj.GenerateResource.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.AssemblyInfoInputs.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.AssemblyInfo.cs
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.csproj.CoreCompileInputs.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.dll
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\refint\Zadanie_2.dll
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.pdb
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\Zadanie_2.genruntimeconfig.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\LINQ_Turchanova\Zadanie_2\Zadanie_2\obj\Debug\net10.0-windows\ref\Zadanie_2.dll
